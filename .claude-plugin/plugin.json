@@ -18,6 +18,7 @@
   ],
   "skills": [
     "./skills/investigation/investigate",
+    "./skills/investigation/pair-investigate",
     "./skills/investigation/hunt",
     "./skills/investigation/evidence",
     "./skills/investigation/untrusted-artifacts",

@@ -17,6 +17,7 @@ Three layers run **underneath** everything: how claims are tiered, how hostile m
 | What you have | Start with |
 |---|---|
 | An alert, a suspicious log, a "is this host compromised" | **`/investigate`** |
+| The same, but you want to work it yourself with the agent alongside | **`/pair-investigate`** |
 | A hypothesis, an intel report, a technique never checked here | **`/hunt`** |
 | A system or design to review | **`/threat-model`** |
 | A known weakness and a decision to make about it | **`/risk-call`** |
@@ -34,6 +35,8 @@ Three layers run **underneath** everything: how claims are tiered, how hostile m
    - A behaviour worth catching → **`/detection-engineering`**
    - A question of how far it reached → **`/hunt`**
 3. **`/findings`** — write it up and publish. BLUF first, three altitudes, every claim tiered. Run this whenever the work leaves the conversation, which is almost always.
+
+**Who drives?** `/investigate` is an **agent loop**: the agent works the signal and you review the verdict. **`/pair-investigate`** is a **pair loop**: you pick each question and decide each reading, while the agent does the volume work and tries to prove you wrong. It leaves a case file that `/investigate` can take to scope and verdict. Choose it when you need to own the conclusions, not just receive them.
 
 `/investigate` is user-invoked, so nothing hands work *to* it automatically — when another skill produces a lead, it tells you, and you start the investigation.
 
